@@ -8,9 +8,12 @@
 <meta property="og:title" content="유료 AI, 0원으로 쓰는 사이트 4곳">
 <meta property="og:description" content="EBS AI이솦 · 뤼튼 · 아레나 · 모두의 AI — 조건과 한도까지 정리한 무료 AI 가이드">
 <meta property="og:type" content="article">
-<link rel="preconnect" href="https://cdn.jsdelivr.net">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
+  @font-face{
+    font-family:"Pretendard VF";
+    src:url("fonts/PretendardVariable-subset.woff2") format("woff2");
+    font-weight:45 920; font-style:normal; font-display:swap;
+  }
   :root{
     --char:#1E222A; --soft:#5A616D; --gray:#8A909B;
     --line:#E9ECF0; --panel:#F7F8FA; --coral:#FF5A4E; --coral-tint:#FFF3F1;
@@ -20,7 +23,7 @@
   html{-webkit-text-size-adjust:100%}
   body{
     margin:0; background:#fff; color:var(--char);
-    font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+    font-family:"Pretendard VF",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
     line-height:1.7; word-break:keep-all; -webkit-font-smoothing:antialiased;
   }
   a{color:inherit}
@@ -87,9 +90,15 @@
   tbody tr:nth-child(odd) td{background:#FCFCFD}
   tbody td:first-child{font-weight:700}
   @media(max-width:600px){
-    table{font-size:14px}
-    thead th,tbody td{padding:11px 10px}
-    thead th:nth-child(2),tbody td:nth-child(2){display:none}
+    .tablewrap{border:0; border-radius:0}
+    table,tbody,tr,td{display:block; width:100%}
+    thead{display:none}
+    tbody tr{border:1px solid var(--line); border-radius:14px; margin-bottom:10px; background:#fff; padding:4px 0}
+    tbody tr:nth-child(odd) td{background:transparent}
+    tbody td{border:0; padding:3px 16px; font-size:15px}
+    tbody td:first-child{font-size:17px; padding-top:12px}
+    tbody td:last-child{padding-bottom:14px}
+    tbody td + td::before{content:attr(data-label); color:var(--gray); font-size:12.5px; font-weight:600; margin-right:8px}
   }
 
   .tips{display:grid; gap:12px; margin-top:14px}
@@ -235,10 +244,10 @@
           <tr><th>사이트</th><th>한도</th><th>이럴 때</th></tr>
         </thead>
         <tbody>
-          <tr><td>EBS AI이솦</td><td>하루 4만 토큰</td><td>결제 전 5종 AI 비교</td></tr>
-          <tr><td>뤼튼</td><td>채팅 구독 없음</td><td>한국어 문서 초안</td></tr>
-          <tr><td>아레나</td><td>하루 크레딧</td><td>최신 모델 테스트</td></tr>
-          <tr><td>모두의 AI</td><td>12/15 오픈</td><td>전화·카톡으로 쓰기</td></tr>
+          <tr><td>EBS AI이솦</td><td data-label="한도">하루 4만 토큰</td><td data-label="이럴 때">결제 전 5종 AI 비교</td></tr>
+          <tr><td>뤼튼</td><td data-label="한도">채팅 구독 없음</td><td data-label="이럴 때">한국어 문서 초안</td></tr>
+          <tr><td>아레나</td><td data-label="한도">하루 크레딧</td><td data-label="이럴 때">최신 모델 테스트</td></tr>
+          <tr><td>모두의 AI</td><td data-label="한도">12/15 오픈</td><td data-label="이럴 때">전화·카톡으로 쓰기</td></tr>
         </tbody>
       </table>
     </div>
