@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>유료 AI, 0원으로 쓰는 사이트 4곳 — 솔브아크 스튜디오</title>
+<meta name="description" content="클로드·챗GPT·제미나이를 결제 없이 쓰는 방법. EBS AI이솦, 뤼튼, 아레나, 그리고 12월 15일 오픈하는 정부 '모두의 AI'까지 2026년 12월 기준으로 정리했습니다.">
+<meta property="og:title" content="유료 AI, 0원으로 쓰는 사이트 4곳">
+<meta property="og:description" content="EBS AI이솦 · 뤼튼 · 아레나 · 모두의 AI — 조건과 한도까지 정리한 무료 AI 가이드">
+<meta property="og:type" content="article">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+  :root{
+    --char:#1E222A; --soft:#5A616D; --gray:#8A909B;
+    --line:#E9ECF0; --panel:#F7F8FA; --coral:#FF5A4E; --coral-tint:#FFF3F1;
+    --w:760px;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:#fff; color:var(--char);
+    font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+    line-height:1.7; word-break:keep-all; -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit}
+  .wrap{max-width:var(--w); margin:0 auto; padding:0 22px}
+
+  header.top{border-bottom:1px solid var(--line); position:sticky; top:0; background:rgba(255,255,255,.92); backdrop-filter:saturate(180%) blur(8px); z-index:20}
+  .top-in{max-width:var(--w); margin:0 auto; padding:14px 22px; display:flex; justify-content:space-between; align-items:center}
+  .brand{font-size:12px; letter-spacing:.18em; font-weight:600; color:var(--gray)}
+  .brand b{color:var(--char); letter-spacing:.18em}
+  .date{font-size:12px; color:var(--gray); letter-spacing:.06em}
+
+  .hero{padding:54px 0 30px}
+  .eyebrow{font-size:15px; color:var(--soft); font-weight:600; margin:0 0 14px}
+  h1{font-size:clamp(34px,7.4vw,50px); line-height:1.24; letter-spacing:-.03em; font-weight:800; margin:0 0 20px}
+  h1 .accent{color:var(--coral)}
+  .lead{font-size:17px; color:var(--soft); margin:0 0 8px}
+  .meta{font-size:13px; color:var(--gray); margin-top:18px}
+
+  .tldr{background:var(--panel); border-radius:18px; padding:24px 22px; margin:34px 0 10px}
+  .tldr h2{font-size:13px; letter-spacing:.14em; color:var(--gray); font-weight:700; margin:0 0 16px}
+  .tldr ul{list-style:none; margin:0; padding:0}
+  .tldr li{display:flex; gap:12px; padding:9px 0; font-size:15.5px}
+  .tldr li + li{border-top:1px solid #EDEFF3}
+  .tldr .n{color:var(--coral); font-weight:800; min-width:24px; font-size:14px; padding-top:2px}
+  .tldr span.t{color:var(--char); font-weight:700}
+  .tldr span.d{color:var(--soft); font-weight:400}
+
+  nav.jump{display:flex; gap:8px; overflow-x:auto; padding:22px 0 6px; -webkit-overflow-scrolling:touch; scrollbar-width:none}
+  nav.jump::-webkit-scrollbar{display:none}
+  nav.jump a{flex:0 0 auto; text-decoration:none; font-size:13.5px; font-weight:600; color:var(--soft); background:var(--panel); padding:9px 14px; border-radius:999px; border:1px solid transparent}
+  nav.jump a:first-child{color:var(--coral); background:var(--coral-tint)}
+
+  section.item{padding:44px 0 6px; border-top:1px solid var(--line); margin-top:44px}
+  .num{font-size:14px; font-weight:800; color:var(--coral); letter-spacing:.06em}
+  .item h2{font-size:clamp(26px,5.4vw,34px); letter-spacing:-.02em; font-weight:800; margin:6px 0 6px; line-height:1.3}
+  .item .sub{font-size:16px; color:var(--soft); margin:0 0 4px}
+  .tagline{display:inline-flex; gap:6px; font-size:12px; font-weight:600; color:var(--gray); border:1px solid var(--line); border-radius:999px; padding:4px 10px; margin-top:12px}
+
+  dl.spec{margin:22px 0 0; border-top:1px solid var(--line)}
+  dl.spec > div{display:grid; grid-template-columns:104px 1fr; gap:14px; padding:14px 2px; border-bottom:1px solid var(--line)}
+  dl.spec dt{font-size:13px; color:var(--gray); font-weight:600; margin:0; padding-top:2px}
+  dl.spec dd{margin:0; font-size:16px; font-weight:500}
+  dl.spec dd b{font-weight:700}
+  @media(max-width:520px){
+    dl.spec > div{grid-template-columns:1fr; gap:2px}
+    dl.spec dt{font-size:12.5px}
+    dl.spec dd{font-size:15.5px}
+  }
+
+  .callout{margin:20px 0 0; padding:16px 18px; border-radius:14px; font-size:15.5px}
+  .callout .lbl{display:block; font-size:12px; font-weight:800; letter-spacing:.08em; margin-bottom:6px}
+  .callout.when{background:var(--coral-tint); border-left:3px solid var(--coral)}
+  .callout.when .lbl{color:var(--coral)}
+  .callout.warn{background:var(--panel); border-left:3px solid #C8CDD6}
+  .callout.warn .lbl{color:var(--gray)}
+
+  .golink{display:inline-flex; align-items:center; gap:8px; margin-top:22px; text-decoration:none; font-weight:700; font-size:15.5px; color:var(--char); border-bottom:2px solid var(--coral); padding-bottom:3px}
+  .golink .ar{color:var(--coral); font-weight:800}
+
+  .tablewrap{margin-top:14px; border:1px solid var(--line); border-radius:16px; overflow:hidden}
+  table{width:100%; border-collapse:collapse; font-size:15px}
+  thead th{background:var(--char); color:#fff; text-align:left; font-weight:600; font-size:13.5px; padding:13px 14px}
+  tbody td{padding:14px; border-top:1px solid var(--line); vertical-align:top}
+  tbody tr:nth-child(odd) td{background:#FCFCFD}
+  tbody td:first-child{font-weight:700}
+  @media(max-width:600px){
+    table{font-size:14px}
+    thead th,tbody td{padding:11px 10px}
+    thead th:nth-child(2),tbody td:nth-child(2){display:none}
+  }
+
+  .tips{display:grid; gap:12px; margin-top:14px}
+  .tip{border:1px solid var(--line); border-radius:14px; padding:16px 18px}
+  .tip .q{font-weight:700; font-size:15.5px}
+  .tip .a{color:var(--soft); font-size:15px; margin-top:3px}
+
+  footer{margin-top:56px; border-top:1px solid var(--line); padding:30px 0 60px}
+  footer .who{font-weight:800; font-size:20px; letter-spacing:-.01em}
+  footer .line{font-size:14px; color:var(--soft); margin-top:4px}
+  footer .fine{font-size:12.5px; color:var(--gray); margin-top:18px; line-height:1.65}
+  footer .fine a{color:var(--gray)}
+
+  .src{margin-top:34px; font-size:12.5px; color:var(--gray); line-height:1.8}
+  .src b{color:var(--soft); font-weight:700}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="top-in">
+    <div class="brand"><b>SOLVARK</b> STUDIO</div>
+    <div class="date">2026.12</div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <div class="hero">
+    <p class="eyebrow">클로드 · 챗GPT · 제미나이</p>
+    <h1>유료 AI, <span class="accent">0원</span>으로<br>쓰는 사이트 4곳</h1>
+    <p class="lead">결제 없이 오늘 바로 쓰는 곳 4곳, 그리고 12월 15일 문을 여는 보너스까지.</p>
+    <p class="meta">2026년 12월 9일 기준 · 공식 안내와 보도자료를 직접 확인해 정리했습니다.</p>
+  </div>
+
+  <div class="tldr">
+    <h2>한 줄 요약</h2>
+    <ul>
+      <li><span class="n">01</span><span><span class="t">EBS AI이솦</span> <span class="d">— 5개 AI를 한 화면에서, 하루 4만 토큰</span></span></li>
+      <li><span class="n">02</span><span><span class="t">뤼튼</span> <span class="d">— 한국어 문서 초안, 채팅 구독 없음</span></span></li>
+      <li><span class="n">03</span><span><span class="t">아레나</span> <span class="d">— 최신 모델 비교하고 투표하기</span></span></li>
+      <li><span class="n">04</span><span><span class="t">모두의 AI</span> <span class="d">— 12월 15일, 전화·카톡·TV로</span></span></li>
+    </ul>
+  </div>
+
+  <nav class="jump">
+    <a href="#s1">EBS AI이솦</a>
+    <a href="#s2">뤼튼</a>
+    <a href="#s3">아레나</a>
+    <a href="#s4">모두의 AI</a>
+    <a href="#compare">비교표</a>
+  </nav>
+
+  <!-- 1 -->
+  <section class="item" id="s1">
+    <div class="num">01</div>
+    <h2>EBS AI이솦</h2>
+    <p class="sub">챗GPT · 제미나이 · 클로드 · 엑사원 · 솔라, 다섯 개 AI를 한 화면에서.</p>
+    <span class="tagline">국내 · 공공 · 2026.11.26 오픈</span>
+
+    <dl class="spec">
+      <div><dt>이용료</dt><dd><b>무료</b> — 카드 등록 없음. EBS 통합 회원 + 휴대폰 본인인증 1회</dd></div>
+      <div><dt>쓰는 AI</dt><dd>ChatGPT, Gemini, Claude, EXAONE(LG), Solar(Upstage)</dd></div>
+      <div><dt>하루 한도</dt><dd><b>1인당 4만 토큰</b> — 5종과 강의 중 질문을 모두 합산, 자정에 초기화</dd></div>
+      <div><dt>되는 것</dt><dd>대화 중 모델을 바꿔도 앞 맥락이 이어짐 · 파일(PDF·이미지) 첨부 최대 3개 · 이미지 생성은 제미나이만 · 대화는 90일 보관</dd></div>
+      <div><dt>대상</dt><dd>유아·초등·중고등·학부모·교육자·시니어 6개 대상별 강좌. 연말까지 400편 공개 예정</dd></div>
+    </dl>
+
+    <div class="callout when"><span class="lbl">이럴 때</span>유료로 결제하기 전에, 내 업무에 맞는 AI가 뭔지 먼저 가려볼 때. 같은 질문을 모델만 바꿔 던지면 답의 결이 바로 비교됩니다.</div>
+    <div class="callout warn"><span class="lbl">알아두기</span>2026년 12월 9일 기준, 공식 안내 어디에도 무료 종료일이나 유료 전환 공지가 없습니다. 다만 하루 4만 토큰은 짧은 질문에도 꽤 빠르게 줄어드니, 긴 작업은 한 번에 몰아서 물어보세요. 이름·연락처 같은 개인정보는 넣지 마세요.</div>
+
+    <a class="golink" href="https://www.ebsai.co.kr" target="_blank" rel="noopener">ebsai.co.kr 열기 <span class="ar">↗</span></a>
+  </section>
+
+  <!-- 2 -->
+  <section class="item" id="s2">
+    <div class="num">02</div>
+    <h2>뤼튼 (Wrtn)</h2>
+    <p class="sub">한국어에 맞춰진 무료 AI. 웹은 로그인 없이도 바로 채팅.</p>
+    <span class="tagline">국내 · 한국어 특화</span>
+
+    <dl class="spec">
+      <div><dt>이용료</dt><dd><b>무료</b> — 채팅에 매달 내는 구독 없음</dd></div>
+      <div><dt>시작</dt><dd>웹은 비로그인도 채팅 1개방으로 사용 가능. 앱은 로그인 필요</dd></div>
+      <div><dt>되는 것</dt><dd>한국어 문서 양식 도구 20여 개 — 자기소개서, 블로그, 상품 상세페이지, 요약, 발표 대본 등. 답변 재생성·복사</dd></div>
+      <div><dt>종료된 것</dt><dd>채팅의 인터넷 검색 답변과 도구의 이미지 생성은 2026년 3월 9일 종료</dd></div>
+    </dl>
+
+    <div class="callout when"><span class="lbl">이럴 때</span>자기소개서·상세페이지·블로그처럼 한국어 양식이 필요한 초안을 잡을 때. 빈 대화창 대신 칸이 미리 나뉘어 있어 무엇을 넣어야 할지 몰라도 시작할 수 있습니다.</div>
+    <div class="callout warn"><span class="lbl">알아두기</span>'무제한'은 횟수 한도를 공개하지 않았다는 뜻이고, 이용약관에는 공정사용정책(계정 돌려쓰기·자동화 금지)이 있습니다. 또 동의한 대화는 뤼튼 자체 AI 학습에 쓰일 수 있으니, 회사 자료나 고객 정보는 설정에서 학습 제외 여부를 먼저 확인하세요.</div>
+
+    <a class="golink" href="https://wrtn.ai" target="_blank" rel="noopener">wrtn.ai 열기 <span class="ar">↗</span></a>
+  </section>
+
+  <!-- 3 -->
+  <section class="item" id="s3">
+    <div class="num">03</div>
+    <h2>아레나 (Arena)</h2>
+    <p class="sub">옛 LMArena. 이름을 가린 두 AI를 붙여 놓고 내가 투표하는, 세계 최대 AI 비교 실험장.</p>
+    <span class="tagline">해외 · 무료 체험 · 2026년 1월 arena.ai로 개명</span>
+
+    <dl class="spec">
+      <div><dt>이용료</dt><dd><b>무료</b> — 하루 사용 크레딧 안에서. Text·Code 아레나의 배틀은 크레딧에서 차감되지 않음</dd></div>
+      <div><dt>모드</dt><dd><b>Battle</b> 이름 가린 두 모델 비교·투표 / <b>Side by Side</b> 내가 두 모델 선택 / <b>Direct</b> 한 모델과 대화</dd></div>
+      <div><dt>로그인</dt><dd>리더보드는 로그인 없이. Direct·Side by Side·이미지·영상 아레나는 로그인 후</dd></div>
+      <div><dt>특징</dt><dd>새 모델이 정식 공개 전 코드네임으로 배틀에 먼저 올라오기도. 뉴스에 나오는 '아레나 몇 위'의 그 순위</dd></div>
+    </dl>
+
+    <div class="callout when"><span class="lbl">이럴 때</span>새로 나온 모델이 진짜 괜찮은지, 결제 전에 내 질문으로 직접 시험할 때. 리더보드 1위가 내 일에 1등은 아니니까요.</div>
+    <div class="callout warn"><span class="lbl">알아두기</span>입력한 대화가 <b>공개 연구 데이터셋과 모델 제공사에 공유될 수 있습니다.</b> Battle·Side by Side·Direct 모두 해당됩니다. 이름·연락처·계약서·회사 코드는 절대 넣지 마세요. 하루 크레딧과 모델별 사용 한도도 있습니다.</div>
+
+    <a class="golink" href="https://arena.ai" target="_blank" rel="noopener">arena.ai 열기 <span class="ar">↗</span></a>
+  </section>
+
+  <!-- 4 -->
+  <section class="item" id="s4">
+    <div class="num">04</div>
+    <h2>정부 '모두의 AI'</h2>
+    <p class="sub">SKT · 카카오 · KT가 함께 만든 국산 AI. 12월 15일 화요일, 세 서비스가 동시에 문을 엽니다.</p>
+    <span class="tagline">보너스 · 2026.12.15 오픈 예정</span>
+
+    <dl class="spec">
+      <div><dt>에이닷올 (SKT)</dt><dd>앱 설치 없이 <b>전화·문자</b>로 묻고 안내받기. 디지털 취약계층을 겨냥한 방식</dd></div>
+      <div><dt>톡톡박사 (카카오)</dt><dd><b>카카오톡</b>에서 캐릭터 '복심이'와 대화하며 묻고, 챙기고, 신청까지</dd></div>
+      <div><dt>이음큐브 (KT)</dt><dd>부동산·쇼핑 등 생활 관심사 해결, 스마트폰은 물론 <b>TV</b>에서도</dd></div>
+      <div><dt>비용</dt><dd><b>무료</b> — 정부 사업. 12월 15일부터 시작, 완성형은 2027년 말 목표로 단계적 개발</dd></div>
+      <div><dt>성능</dt><dd>정부 설명으로 "해외 유료 AI의 약 90% 수준". 무엇과 어떻게 비교한 값인지는 공개되지 않았습니다</dd></div>
+    </dl>
+
+    <div class="callout when"><span class="lbl">이럴 때</span>앱 설치가 부담스러운 부모님이나, 카톡만 쓰는 분께 AI를 처음 알려드릴 때. 승차권 예매 같은 생활 기능도 붙습니다.</div>
+    <div class="callout warn"><span class="lbl">알아두기</span>오늘(12월 9일) 기준 아직 오픈 전입니다. 12월 15일 화요일부터 사용할 수 있고, 출시 첫날의 기능과 1년 뒤의 기능이 같지는 않을 전망입니다.</div>
+  </section>
+
+  <!-- compare -->
+  <section class="item" id="compare">
+    <div class="num">05</div>
+    <h2>언제, 뭘 쓰면 좋을까</h2>
+    <p class="sub">네 곳 다 무료입니다. 오늘 할 일에 맞춰 하나만 골라 쓰세요.</p>
+
+    <div class="tablewrap">
+      <table>
+        <thead>
+          <tr><th>사이트</th><th>한도</th><th>이럴 때</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>EBS AI이솦</td><td>하루 4만 토큰</td><td>결제 전 5종 AI 비교</td></tr>
+          <tr><td>뤼튼</td><td>채팅 구독 없음</td><td>한국어 문서 초안</td></tr>
+          <tr><td>아레나</td><td>하루 크레딧</td><td>최신 모델 테스트</td></tr>
+          <tr><td>모두의 AI</td><td>12/15 오픈</td><td>전화·카톡으로 쓰기</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="tips">
+      <div class="tip"><div class="q">결제 전에 비교만 하고 싶다</div><div class="a">AI이솦에서 같은 질문을 5개 모델에 던져 보세요. 내 업무에 맞는 모델이 보이면 그것만 결제하면 됩니다.</div></div>
+      <div class="tip"><div class="q">한국어 서류 초안이 급하다</div><div class="a">뤼튼의 양식 도구가 빈 창보다 빠릅니다. 자기소개서·상세페이지·블로그는 칸이 질문을 대신해 줍니다.</div></div>
+      <div class="tip"><div class="q">새 모델이 좋다는 말이 많다</div><div class="a">아레나 Battle에서 내 질문으로 직접 붙여 보세요. 투표하면 정체가 공개됩니다.</div></div>
+      <div class="tip"><div class="q">부모님께 AI를 알려드리고 싶다</div><div class="a">12월 15일부터는 전화·카톡으로 되는 '모두의 AI'가 가장 쉽습니다.</div></div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="who">@solvark.studio</div>
+    <div class="line">솔브아크 스튜디오 · 매일 쓰는 AI와 돈 이야기</div>
+    <div class="fine">
+      이 문서는 2026년 12월 9일 기준, 각 서비스의 공식 안내와 과학기술정보통신부·EBS 보도자료를 확인해 정리했습니다.
+      무료 한도와 조건은 서비스 사정으로 바뀔 수 있으니, 결제 전에 한 번 더 확인하세요.
+    </div>
+    <div class="src">
+      <b>참고</b><br>
+      EBS AI이솦 공식 안내(ebsai.co.kr) · 전자신문 2026.11.27 · 커넥트이천 2026.11.29<br>
+      뤼튼 고객센터·이용약관·개인정보처리방침(2026.11 확인)<br>
+      Arena 도움말·이용약관(arena.ai)<br>
+      과학기술정보통신부 보도자료 2026.12.2 · 연합뉴스 2026.12.1 · 이데일리 2026.12.2
+    </div>
+  </footer>
+</main>
+
+</body>
+</html>
